@@ -1,0 +1,20 @@
+cat > .gitignore << 'EOF'
+# Environment
+bsky_env/
+.venv/
+*.pyc
+__pycache__/
+
+# Sensitive data
+.env
+*.log
+
+# Data
+bsky_data/
+logs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+EOF
